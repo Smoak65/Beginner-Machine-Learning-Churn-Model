@@ -31,8 +31,3 @@ pip install -r requirements.txt
 python churn_model.py
 ```
 
-## Suggested GitHub repo name
-`beginner-ml-churn-model`
-
-## Resume-ready description
-Built a Python churn prediction model using pandas and scikit-learn, including preprocessing, logistic regression, and model evaluation.
